@@ -1,0 +1,1 @@
+ALTER TABLE "customer" ADD COLUMN "visits" integer NOT NULL;

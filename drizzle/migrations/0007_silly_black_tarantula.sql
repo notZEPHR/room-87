@@ -1,0 +1,1 @@
+ALTER TABLE "station" RENAME COLUMN "station_status" TO "status";

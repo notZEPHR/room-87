@@ -1,0 +1,2 @@
+CREATE TYPE "public"."station_status" AS ENUM('available', 'in-use', 'maintenance');--> statement-breakpoint
+ALTER TABLE "station" ADD COLUMN "station_status" "station_status" DEFAULT 'available' NOT NULL;
