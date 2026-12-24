@@ -12,3 +12,4 @@ export const sessionStatus = pgEnum("session_status", ["active", "completed", "h
 export const refreshmentType = pgEnum("refreshment_type", ["soda", "water", "snack"])
 export const expenseType = pgEnum("expense_type", ["expense", "salary"])
 export const stationStatus = pgEnum("station_status", ["available", "in-use", "maintenance"])
+export const notificationType = pgEnum("notification_type", ["sessions", "games", "packages", "refreshments", "stations", "customers", "expenses"])

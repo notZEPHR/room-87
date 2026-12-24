@@ -7,6 +7,7 @@ import {getAllPackages} from "@/lib/actions/office/packages/queries";
 import {getAllRefreshments} from "@/lib/actions/office/refreshments/queries";
 import {getAllCustomers} from "@/lib/actions/office/customers/queries";
 import {getAllStations} from "@/lib/actions/office/stations/queries";
+import { Button } from "@/components/ui/button";
 
 const DashboardComponent = () => {
     const userId = "1"
