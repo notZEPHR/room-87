@@ -1,19 +1,19 @@
-export type PermAction = "view" | "create" | "edit" | "delete" | "export";
+export type PermAction = "view" | "create" | "update" | "delete" | "export";
 
 export type ResourceDef = {
     key: string; label: string; hint: string; actions: PermAction[];
 };
 
 export const RESOURCES: ResourceDef[] = [
-    { key: "sessions", label: "Sessions", hint: "Gaming sessions, pauses & stations", actions: ["view", "create", "edit", "delete", "export"] },
-    { key: "games", label: "Games & Packages", hint: "All available games", actions: ["view", "create", "edit", "delete"] },
-    { key: "packages", label: "Packages", hint: "Game packages and their prices", actions: ["view", "create", "edit", "delete"] },
-    { key: "refreshments", label: "Refreshments", hint: "Stock & purchases", actions: ["view", "create", "edit", "delete", "export"] },
-    { key: "customers", label: "Customers", hint: "Customer records", actions: ["view", "create", "edit", "delete"] },
-    { key: "stations", label: "Stations", hint: "Consoles & stations", actions: ["view", "create", "edit", "delete"] },
-    { key: "expenses", label: "Expenses", hint: "Costs & payouts", actions: ["view", "create", "edit", "delete", "export"] },
+    { key: "sessions", label: "Sessions", hint: "Gaming sessions, pauses & stations", actions: ["view", "create", "update", "delete", "export"] },
+    { key: "games", label: "Games & Packages", hint: "All available games", actions: ["view", "create", "update", "delete"] },
+    { key: "packages", label: "Packages", hint: "Game packages and their prices", actions: ["view", "create", "update", "delete"] },
+    { key: "refreshments", label: "Refreshments", hint: "Stock & purchases", actions: ["view", "create", "update", "delete", "export"] },
+    { key: "customers", label: "Customers", hint: "Customer records", actions: ["view", "create", "update", "delete"] },
+    { key: "stations", label: "Stations", hint: "Consoles & stations", actions: ["view", "create", "update", "delete"] },
+    { key: "expenses", label: "Expenses", hint: "Costs & payouts", actions: ["view", "create", "update", "delete", "export"] },
     { key: "analytics", label: "Analytics", hint: "All business analytics", actions: ["view", "export"] },
-    { key: "settings", label: "Settings", hint: "Configuration", actions: ["view", "edit"] },
+    { key: "settings", label: "Settings", hint: "Configuration", actions: ["view", "update"] },
 ];
 
 export type RolePermissions = Record<string, PermAction[]>;

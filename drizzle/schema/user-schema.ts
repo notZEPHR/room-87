@@ -7,6 +7,10 @@ export const user = pgTable("user", {
   lastName: text("last_name").notNull(),
   email: text().unique().notNull(),
   role: roles().notNull(),
+  store: text().default("Room 87").notNull(),
+  phone: text(),
+  image: text(),
+  passwordChangedAt: timestamp("password_changed_at", { withTimezone: true }),
   createdAt: timestamp("created_at", { withTimezone: true }).defaultNow().notNull(),
   updatedAt: timestamp("updated_at", { withTimezone: true }).defaultNow().notNull().$onUpdate(() => new Date()),
 });
