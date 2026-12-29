@@ -1,3 +1,12 @@
+import {Route} from "next";
+import {LucideIcon} from "lucide-react";
+
+export type NavItem = {
+    name: string;
+    href: Route;
+    icon: LucideIcon;
+}
+
 type GameType = "time" | "match"
 
 export type Game = {
