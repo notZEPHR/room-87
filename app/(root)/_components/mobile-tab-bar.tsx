@@ -12,7 +12,7 @@ const MobileTabBar = () => {
     return (
         <nav
             aria-label="Main"
-            className="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-[#020202] pb-[env(safe-area-inset-bottom)] md:hidden"
+            className="fixed inset-x-0 bottom-0 z-50 border-t border-white/10 bg-[#020202] pb-[env(safe-area-inset-bottom)] sm:hidden"
         >
             <div className="relative">
                 <motion.div
@@ -47,7 +47,7 @@ const MobileTabBar = () => {
                                     aria-current={active ? "page" : undefined}
                                     className={cn(
                                         "flex flex-col items-center gap-1 pb-2 text-[10px] font-medium transition-colors duration-300 active:opacity-85",
-                                        active ? "text-[#e6521a]" : "text-white/50"
+                                        active ? "text-primary" : "text-white/50"
                                     )}
                                 >
                                     <Icon size={24} />

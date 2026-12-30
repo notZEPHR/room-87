@@ -7,6 +7,15 @@ export type NavItem = {
     icon: LucideIcon;
 }
 
+export type NotificationItem = {
+    id: string
+    type: "sessions" | "games" | "packages" | "refreshments" | "stations" | "customers" | "expenses"
+    message: string
+    href?: Route | string | null
+    read: boolean
+    time: Date | string
+}
+
 type GameType = "time" | "match"
 
 export type Game = {

@@ -12,13 +12,13 @@ export const SYSTEM_ROLE_META: SystemRoleMeta[] = [
 ]
 
 const MANAGER_BASELINE: RolePermissions = {
-    sessions: ["view", "create", "edit", "delete", "export"],
+    sessions: ["view", "create", "update", "delete", "export"],
     games: ["view"],
     packages: ["view"],
     refreshments: ["view"],
-    customers: ["view", "create", "edit", "delete"],
+    customers: ["view", "create", "update", "delete"],
     stations: ["view"],
-    settings: ["view", "create", "edit", "delete"],
+    settings: ["view", "create", "update", "delete"],
 }
 
 export const baselineFor = (slug: RoleSlug): RolePermissions => {
