@@ -9,6 +9,7 @@ export const getNotificationsAction = async (userId: string) => {
             id: userNotification.id,
             notificationId: notification.id,
             type: notification.type,
+            href: notification.href,
             message: notification.message,
             read: userNotification.read,
             time: userNotification.createdAt,
@@ -77,6 +78,17 @@ export const clearNotificationsAction = async (userId: string) => {
         .set({ dismissedAt: new Date() })
         .where(and(
             eq(userNotification.userId, userId),
+            isNull(userNotification.dismissedAt),
+        ))
+}
+
+export const clearNotificationAction = async (userId: string, userNotificationId: string) => {
+    await db
+        .update(userNotification)
+        .set({ dismissedAt: new Date() })
+        .where(and(
+            eq(userNotification.userId, userId),
+            eq(userNotification.id, userNotificationId),
             isNull(userNotification.dismissedAt),
         ))
 }

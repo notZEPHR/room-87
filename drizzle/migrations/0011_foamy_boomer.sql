@@ -1,0 +1,1 @@
+ALTER TABLE "notification" ALTER COLUMN "href" SET NOT NULL;

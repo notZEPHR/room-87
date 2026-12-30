@@ -64,6 +64,27 @@
       "when": 1797692065710,
       "tag": "0008_quiet_mentallo",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1798620717393,
+      "tag": "0009_illegal_deathstrike",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "7",
+      "when": 1798623559840,
+      "tag": "0010_daffy_slipstream",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "7",
+      "when": 1798623699219,
+      "tag": "0011_foamy_boomer",
+      "breakpoints": true
     }
   ]
 }
