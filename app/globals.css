@@ -145,13 +145,31 @@
   animation: none;
   mix-blend-mode: normal;
 }
-  ::view-transition-old(root), ::view-transition-new(root) {
+::view-transition-old(root), ::view-transition-new(root) {
     animation: none;
     mix-blend-mode: normal;
 }
-  html[data-magicui-theme-vt="active"]::view-transition-group(root) {
-    animation-duration: var(--magicui-theme-toggle-vt-duration);
+
+
+.heat-idle {
+  background-color: color-mix(in srgb, var(--foreground) 8%, transparent);
 }
-  html[data-magicui-theme-vt="active"]::view-transition-new(root) {
-    clip-path: var(--magicui-theme-vt-clip-from);
+
+.heat-used {
+  background-color: color-mix(in srgb, var(--chart-3) 30%, transparent);
+  background-image: repeating-linear-gradient(
+          135deg,
+          color-mix(in srgb, var(--chart-3) 16%, transparent) 0px,
+          color-mix(in srgb, var(--chart-3) 16%, transparent) 2px,
+          transparent 2px,
+          transparent 6px
+  );
+  /*background-color: var(--secondary);*/
+  /*background-image: repeating-linear-gradient(*/
+  /*        135deg,*/
+  /*        rgb(255 255 255 / 0.10) 0px,*/
+  /*        rgb(255 255 255 / 0.10) 2px,*/
+  /*        transparent 2px,*/
+  /*        transparent 6px*/
+  /*);*/
 }
