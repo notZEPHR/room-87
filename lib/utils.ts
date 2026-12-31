@@ -30,3 +30,10 @@ export const formatTimeAgo = (timestamp?: string | Date) => {
 export const capitalizeFirstLetter = (str?: string) => {
     return str ? str.replace(/\b\w/g, char => char.toUpperCase()) : "";
 }
+
+export const formatGridHour = (h: number) => {
+    const hr = h % 24
+    const display = hr % 12 === 0 ? 12 : hr % 12
+    const period = hr >= 12 ? "PM" : "AM";
+    return { num: String(display), period, full: `${display} ${period}` }
+}
